@@ -1,0 +1,12 @@
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.venv
+.env
+.cache/
+.ruff_cache/
+UPDATES.md
+src/bootloader/bootlogo_luke.bmp

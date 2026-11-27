@@ -1,0 +1,152 @@
+name: "NX_Homebrew_Packages"
+
+default:
+  base_dir: "src"
+  build_dir: "build"
+  pre_release: false
+
+replaces:
+  "luke":
+    files:
+      - from: "bootloader/bootlogo_luke.bmp"
+        to: "bootloader/bootlogo.bmp"
+
+packages:
+  "Atmosphere-NX/Atmosphere":
+    version: "1.12.2"
+    assets:
+      - "*.zip"
+      - name: "fusee.bin"
+        to: "bootloader/payloads/fusee.bin"
+
+  "CTCaer/hekate":
+    version: "v6.5.5"
+    assets:
+      - "hekate_ctcaer_*.zip"
+      - name: "hekate_ctcaer_6.5.5.bin"
+        to: "payload.bin"
+
+  "Horizon-OC/Horizon-OC":
+    version: "2.6.1"
+    assets:
+      - "dist.zip"
+
+  "ITotalJustice/sphaira":
+    version: "1.1.1"
+    assets:
+      - "*.zip"
+    files:
+      - "switch/*"
+
+  "impeeza/sys-patch":
+    version: "v1.6.3.0"
+    assets:
+      - "*.zip"
+
+  "ndeadly/MissionControl":
+    version: "v0.16.1"
+    assets:
+      - "*.zip"
+
+  "ppkantorski/nx-ovlloader":
+    version: "v2.0.3"
+    assets:
+      - "*.zip"
+
+  "ppkantorski/Ultrahand-Overlay":
+    version: "v2.5.4"
+    assets:
+      - "*.ovl"
+
+  "ppkantorski/ovl-sysmodules":
+    version: "v1.5.3"
+    assets:
+      - "*.ovl"
+
+  "ppkantorski/NX-FanControl":
+    version: "1.0.3+r4"
+    assets:
+      - "*.ovl"
+
+  "masagrator/SaltyNX":
+    version: "2.1.4"
+    assets:
+      - "SaltyNX.zip"
+
+  "masagrator/FPSLocker":
+    version: "3.5.1"
+    assets:
+      - "*.ovl"
+
+  "masagrator/FPSLocker-Warehouse":
+    is_clone: true
+    version: "v4"
+    files:
+      - "atmosphere/contents/*"
+      - "SaltySD/plugins/FPSLocker/*"
+
+  "masagrator/ReverseNX-RT":
+    version: "2.2.1"
+    assets:
+      - "*.ovl"
+
+  "XorTroll/emuiibo":
+    version: "1.1.3"
+    assets:
+      - "*.zip"
+    files:
+      - "atmosphere/contents/*"
+      - "emuiibo/*"
+      - "switch/*"
+
+  "CompSciOrBust/Amiigo":
+    version: "2.5.0"
+    assets:
+      - "*.nro"
+
+  "rashevskyv/DBIPatcher":
+    version: "921"
+    assets:
+      - "*.nro"
+      - name: "translation_en.bin"
+        to: "switch/DBI/translation.bin"
+
+  "J-D-K/JKSV":
+    version: "12/02/2025"
+    assets:
+      - "*.nro"
+
+  "luketanti/CyberFoil":
+    version: "1.5.1"
+    assets:
+      - "*.zip"
+
+  "exelix11/SwitchThemeInjector":
+    version: "nxt-3.0.2"
+    assets:
+      - "*.nro"
+
+  "sthetix/JoyOff":
+    version: "1.5.0"
+    assets:
+      - "*.zip"
+
+  "sthetix/Lockpick_RCM_Pro":
+    version: "2.2.0"
+    assets:
+      - "*.zip"
+
+  "sthetix/TegraExplorer-Ext":
+    version: "v4.2.2"
+    assets:
+      - "*.zip"
+
+  "sthetix/FuseCheck":
+    version: "1.0.5"
+    assets:
+      - "*.zip"
+
+  "sthetix/DowngradeFixer":
+    version: "1.0.1"
+    assets:
+      - "*.zip"
